@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 150vh;
+    width: 100%;
+    background-color: aqua;
+    padding: 1px;
+    
+}
+.firsth1{
+    font-family: "Courier New", Courier, monospace;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 40px;
+    color: black;
+}
+.btn{
+    height: 40px;
+    width: 170px;
+    background-color: red;
+    border-radius: 10px; ;
+    margin-left: 43%;
+    border: none;
+    font-size: 20px;
+    color: white;
+    font-weight: 700;
+    font-family: "Courier New", Courier, monospace;
+    
+}
+
+.outerbox{
+    height: auto;
+    width: 50%;
+    /* border: solid 1px; */
+    margin-left: 28%;
+    margin-top: 10px;
+    display: flex;
+      flex-wrap: wrap;
+      /* justify-content: space-between; */
+      column-gap: 10px;               
+    row-gap: 5px;
+    visibility: hidden;
+}
+.display{
+  visibility: visible;
+}
+
+
+.parentbox1{
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    /* border: solid 1px; */
+     
+}
+
+.parentcard1{
+    height: 100%;
+    width: 100%;
+    /* border: solid 1px blue; */
+    border-radius: 10px;
+    position: relative;
+    transform-style: preserve-3d;
+  transition: transform 0.6s;
+    
+}
+
+.frontside{
+    height: 100%;
+    width: 100%;
+    /* border: solid 1px green; */
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: black;
+      backface-visibility: hidden;
+       
+
+}
+.backside{
+    height: 100%;
+    width: 100%;
+    /* border: solid 1px darkgoldenrod; */
+    border-radius: 10px;
+      transform: rotateY(180deg);
+  backface-visibility: hidden;
+  background-color: black;
+ 
+
+   
+}
+.backimg{
+   
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.parentbox1.flipped .parentcard1  {
+  transform: rotateY(180deg);
+
+}
+.bird{
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+}

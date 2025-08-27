@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>GAME</title>
+</head>
+<body>
+    
+
+    <div class="main">
+        <h1 class="firsth1">Find the IMAGE behind the black box...</h1>
+        <button class="btn">Let's Start</button>
+        <div class="outerbox">
+            <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img1.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+<!-- sec -->
+
+<div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img2.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- third -->
+
+            <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img3.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+
+
+  <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img4.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+
+
+              <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img5.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+
+
+
+              <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img6.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+
+              <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img7.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+
+
+              <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./cross.jpg" alt="img8.jpg" class="backimg">
+                    </div>
+                </div>
+            </div>
+
+
+              <div class="parentbox1">
+                <div class="parentcard1">
+                    <div class="frontside"></div>
+                    <div class="backside">
+                        <img src="./bird.jpg" alt="img9.png" class="backimg  bird">
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+
+
+
+
+    <script>
+
+
+
+
+let btn = document.querySelector(".btn");
+let outerbox = document.querySelector(".outerbox");
+let boxes = document.querySelectorAll(".parentbox1");
+let backImgs = document.querySelectorAll(".backimg");
+
+btn.addEventListener("click", function () {
+  outerbox.classList.add("display");
+})
+let randomindex = Math.floor (Math.random() * backImgs.length)
+
+
+backImgs.forEach(function(img){
+    img.src = "./cross.jpg"
+    img.classList.remove("bird")
+    console.log("remove");
+    
+})
+
+
+backImgs[randomindex].src = "./bird.jpg"
+backImgs[randomindex].classList.add("bird")
+console.log("bird");
+
+
+
+boxes.forEach ((box, idx) =>{
+box.addEventListener("click",function(){
+  box.classList.add("flipped")
+ 
+  if (idx === randomindex){
+        alert("Congratulation! you win")
+        
+        
+        setTimeout(function(){
+           location.reload();
+        } ,1000)
+  }
+
+
+
+})
+})
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// yeh store karega random bird box ka index
+
+// btn.addEventListener("click", function () {
+//   outerbox.classList.add("display");
+
+//   // random index 0–8
+//   birdIndex = Math.floor(Math.random() * backImgs.length);
+
+//   // saare backimg ko cross.png bana do
+//   backImgs.forEach(function(img) {
+//     img.src = "./cross.png";
+//     img.classList.remove("bird");
+//   });
+
+//   // ek random box me bird daal do
+//   backImgs[birdIndex].src = "./334289821-Baltimore_Oriole-Matthew_Plante.jpg"; // apni bird image ka path
+//   backImgs[birdIndex].classList.add("bird");
+
+//   console.log("Bird placed at index:", birdIndex);
+// });
+
+// // flip cards + win check
+// boxes.forEach((box, index) => {
+//   box.addEventListener("click", function () {
+//     box.classList.add("flipped");
+
+//     // check if clicked box is the bird one
+//     if (index === birdIndex) {
+//       alert("🎉 You Win!" + birdIndex);
+//     }
+//   });
+// });
+
+
+
+
+    </script>
+</body>
+</html>
